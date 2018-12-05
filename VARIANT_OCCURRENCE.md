@@ -1,5 +1,5 @@
-| Field    |   Required    |  Type | Description |
-|----------|:-------------:|------:|------------:| 
+|  Field   |   Required    |  Type | Description |
+|----------|:-------------:|:-----:|-------------| 
 | variant_occurrence_id | Yes | integer | A unique  identifier for each Variant Occurrence event. |
 | procedure_occurrence_id | Yes | integer | A foreign key identifier to the Procedure occurrence table which  procedure the Specimen is obtained. |
 | specimen_id | Yes | integer | Tumor Specimen ID |
