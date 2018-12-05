@@ -11,8 +11,8 @@ You can navigate the pages using the table of contents below.
 This wiki is a prototype of the Genomic CDM that is on developing, so please use it for reference purpose.
 
 # Table of Contents
-* GENOMIC_TEST
-* TARGET_GENE
-* VARIANT_OCCURRENCE
-* VARIANT_ANNOTATION
+* [GENOMIC_TEST](https://github.com/ABMI/G-CDM/wiki/GENOMIC_TEST)
+* [TARGET_GENE](https://github.com/ABMI/G-CDM/wiki/TARGET_GENE)
+* [VARIANT_OCCURRENCE](https://github.com/ABMI/G-CDM/wiki/VARIANT_OCCURRENCE)
+* [VARIANT_ANNOTATION](https://github.com/ABMI/G-CDM/wiki/VARIANT_ANNOTATION)
 
