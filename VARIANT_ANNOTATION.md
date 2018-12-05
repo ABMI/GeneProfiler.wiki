@@ -1,5 +1,5 @@
 | Field    |   Required    |  Type | Description |
-|----------|:-------------:|------:|------------:| 
+|----------|:-------------:|:------:|------------| 
 | variant_annotation_id | Yes | integer | A unique  identifier for each Variant Annotation event. |
 | variant_occurrence_id | Yes | integer | A foreign key identifier to the variant_occurrence table for  which the variant annotation is recorded. |
 | annotation_database | No | varchar(50) | Database name used to annotate variant |
