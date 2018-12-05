@@ -1,5 +1,5 @@
-| Field    |   Required    |  Type | Description |
-|----------|:-------------:|------:|------------:| 
+|   Field  |   Required    | Type  | Description |
+|----------|:-------------:|:-----:|------------| 
 | genomic_test_id | Yes | integer | A unique identifier for each platform |
 | care_site_id | Yes | integer | A foreign key to the site of primary care in the care_site  table, where the details of the care site are stored. |
 | genomic_test_name | No | varchar(MAX) | Information about the name of platform using sequencing assigned  by institution. |
