@@ -1,18 +1,19 @@
 |  Field   |   Required    |  Type | Description |
 |----------|:-------------:|:-----:|-------------| 
-| variant_occurrence_id | Yes | integer | A unique  identifier for each Variant Occurrence event. |
-| procedure_occurrence_id | Yes | integer | A foreign key identifier to the Procedure occurrence table which  procedure the Specimen is obtained. |
-| specimen_id | Yes | integer | Tumor Specimen ID |
-| reference_specimen_id | No | integer | ID of Normal specimen related to Tumor specimen |
-| target_gene1_id | No | varchar(50) | A foreign key identifier to the target_gene table for which the  variant information is recorded. |
-| target_gene2_id | No | varchar(50) | A foreign key identifier to the target_gene table for which the  variant information is recorded when translocation variant is occurred. |
-| reference_sequence | No | varchar(50) | Transcript id based on a protein coding RNA (mRNA) which is  composed with accession number and version number |
-| rs_id | No | varchar(50) | Reference ID (rsID) maintained by dbSNP |
-| reference_allele | No | varchar(255) | Reference allele sequence (ex. A) |
-| alternative_allele | No | varchar(255) | Variant allele sequence (ex. C) |
-| hgvs_c | No | varchar(255) | HGVS nomenclature about the sequence variant on DNA level. |
-| hgvs_p | No | varchar(255) | HGVS nomenclature about the sequence varianton Protein level. |
-| variant_exon_number | No | integer | Exon number where variant occurred |
+| variant_occurrence_id | Yes | integer | A unique identifier for each variant occurrence event |
+| procedure_occurrence_id | Yes | integer | A foreign key identifier to the Procedure_occurrence table for the procedure used to obtain the specimen |
+| specimen_id | Yes | integer | Tumor specimen ID |
+| reference_specimen_id | No | integer | ID of the normal specimen related to the tumor specimen |
+| target_gene1_id | No | varchar(50) | A foreign key identifier to the Target_gene table for which the variant information is recorded |
+| target_gene2_id | No | varchar(50) | A foreign key identifier to the Target_gene table for which the variant information is recorded when a translocation variant occurs |
+| reference_sequence | No | varchar(50) | Transcript ID based on a protein-coding RNA (mRNA) made up of the accession number and version number |
+| rs_id | No | varchar(50) | dbSNP reference ID (rsID) maintained by NCBI |
+| reference_allele | No | varchar(255) | Reference allele sequence (e.g., A) |
+| alternate_allele | No | varchar(255) | Variant allele sequence (e.g., C) |
+| hgvs_c | No | varchar(MAX) | Nomenclature for the sequence variant at the DNA level |
+| hgvs_p | No | varchar(MAX) | Nomenclature for the sequence variant at the protein level |
+
+| variant_exon_number | No | integer | Exon number in which the variant occurred |
 | variant_read_depth | No | integer | Variant depth divided by read depth |
 | variant_allele_frequency | No | float | Frequency of allele that occurred variation　 |
 | copy_number | No | integer  | Copy number value for CNV data |
