@@ -12,7 +12,6 @@
 | alternate_allele | No | varchar(255) | Variant allele sequence (e.g., C) |
 | hgvs_c | No | varchar(MAX) | Nomenclature for the sequence variant at the DNA level |
 | hgvs_p | No | varchar(MAX) | Nomenclature for the sequence variant at the protein level |
-
 | variant_exon_number | No | integer | Exon number in which the variant occurred |
 | variant_read_depth | No | integer | Variant depth divided by read depth |
 | variant_allele_frequency | No | float | Frequency of allele that occurred variation　 |
