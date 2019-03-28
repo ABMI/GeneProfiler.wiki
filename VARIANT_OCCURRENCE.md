@@ -14,11 +14,11 @@
 | hgvs_p | No | varchar(MAX) | Nomenclature for the sequence variant at the protein level |
 | variant_read_depth | No | integer | Variant depth divided by read depth |
 | variant_exon_number | No | integer | Exon number in which the variant occurred |
-| variant_allele_frequency | No | float | Frequency of allele that occurred variation　 |
-| copy_number | No | integer  | Copy number value for CNV data |
-| cnv_locus | No | varchar(50) | Locus information for CNV |
+| copy_number | No | float | Copy number value for CNV data |
+| cnv_locus | No | varchar(MAX) | Locus information for CNV |
 | fusion_breakpoint | No | integer | sequential position that fusion variant occurred |
-| fusion_supporting_reads | No | integer | Supporting read count of fusion |
-| sequence_alteration | No | varchar(255) | Structural variant type |
-| variant_feature | No | varchar(255) | Functional variant type |
+| fusion_supporting_reads | No | integer | Supporting read count of the fusion |
+| sequence_alteration | No | varchar(MAX) | Structural variant type |
+| variant_feature | No | varchar(MAX) | Functional variant type |
+| genetic origin | No | varchar(50) | Somatic or germline origin or the variant |
 | genotype | No | varchar(50) | Allele state |
