@@ -16,7 +16,7 @@
 | variant_exon_number | No | integer | Exon number in which the variant occurred |
 | copy_number | No | float | Copy number value for CNV data |
 | cnv_locus | No | varchar(MAX) | Locus information for CNV |
-| fusion_breakpoint | No | integer | sequential position that fusion variant occurred |
+| fusion_breakpoint | No | varchar(MAX) | sequential position that fusion variant occurred |
 | fusion_supporting_reads | No | integer | Supporting read count of the fusion |
 | sequence_alteration | No | varchar(MAX) | Structural variant type |
 | variant_feature | No | varchar(MAX) | Functional variant type |
