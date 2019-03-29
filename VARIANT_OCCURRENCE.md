@@ -5,7 +5,9 @@
 | specimen_id | Yes | integer | Tumor specimen ID |
 | reference_specimen_id | No | integer | ID of the normal specimen related to the tumor specimen |
 | target_gene1_id | No | varchar(50) | A foreign key identifier to the Target_gene table for which the variant information is recorded |
+| target_gene1_symbol | No | varchar(255) | A symbol of gene where the variant information is recorded |
 | target_gene2_id | No | varchar(50) | A foreign key identifier to the Target_gene table for which the variant information is recorded when a translocation variant occurs |
+| target_gene2_symbol | No | varchar(255) | A symbol of gene where the variant information is recorded |
 | reference_sequence | No | varchar(50) | Transcript ID based on a protein-coding RNA (mRNA) made up of the accession number and version number |
 | rs_id | No | varchar(50) | dbSNP reference ID (rsID) maintained by NCBI |
 | reference_allele | No | varchar(255) | Reference allele sequence (e.g., A) |
