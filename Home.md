@@ -1,5 +1,7 @@
 **_Genomic-CDM (G-CDM) v2.0 Specifications_**
 
+#### https://www.jmir.org/2019/3/e13249/
+
 ![](https://github.com/ABMI/G-CDM/blob/master/Image/ERD.png)
 
 _Authors: Seo Jeong Shin, Seng Chan You_
